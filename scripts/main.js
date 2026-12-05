@@ -35,9 +35,11 @@ try {
 }
 
 Events.on(ClientLoadEvent, () => {
-    var d = new BaseDialog("JS test");
-    d.cont.add("Блок A (extend Block): " + result.a).wrap().width(500).row();
-    d.cont.add("Блок B (extend + JavaAdapter): " + result.b).wrap().width(500).row();
-    d.addCloseButton();
-    d.show();
+    Vars.ui.menufrag.addButton("JS test", Icon.info, () => {
+        var d = new BaseDialog("JS test");
+        d.cont.add("A (extend Block): " + result.a).row();
+        d.cont.add("B (extend + JavaAdapter): " + result.b).row();
+        d.addCloseButton();
+        d.show();
+    });
 });
