@@ -1,0 +1,16 @@
+type: GenericCrafter
+name: Chrono titanium -> sand
+description: Converts 1 titanium into 4 sand every 0.5 s.
+size: 2
+category: crafting
+requirements: []
+alwaysUnlocked: true
+buildVisibility: shown
+health: 800
+itemCapacity: 20
+craftTime: 30
+consumes: {
+  items: [titanium/1]
+  power: 0.11
+}
+outputItem: sand/4

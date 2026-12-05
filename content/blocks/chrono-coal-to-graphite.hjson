@@ -1,0 +1,16 @@
+type: GenericCrafter
+name: Chrono coal -> graphite
+description: Converts 2 coal into 1 graphite every 0.5 s.
+size: 2
+category: crafting
+requirements: []
+alwaysUnlocked: true
+buildVisibility: shown
+health: 800
+itemCapacity: 20
+craftTime: 30
+consumes: {
+  items: [coal/2]
+  power: 0.19
+}
+outputItem: graphite/1

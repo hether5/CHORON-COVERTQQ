@@ -1,0 +1,16 @@
+type: GenericCrafter
+name: Chrono sand -> lead
+description: Converts 1 sand into 1 lead every 0.5 s.
+size: 2
+category: crafting
+requirements: []
+alwaysUnlocked: true
+buildVisibility: shown
+health: 800
+itemCapacity: 20
+craftTime: 30
+consumes: {
+  items: [sand/1]
+  power: 0.065
+}
+outputItem: lead/1

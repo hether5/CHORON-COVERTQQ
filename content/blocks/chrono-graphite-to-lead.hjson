@@ -1,0 +1,16 @@
+type: GenericCrafter
+name: Chrono graphite -> lead
+description: Converts 1 graphite into 3 lead every 0.5 s.
+size: 2
+category: crafting
+requirements: []
+alwaysUnlocked: true
+buildVisibility: shown
+health: 800
+itemCapacity: 20
+craftTime: 30
+consumes: {
+  items: [graphite/1]
+  power: 0.095
+}
+outputItem: lead/3

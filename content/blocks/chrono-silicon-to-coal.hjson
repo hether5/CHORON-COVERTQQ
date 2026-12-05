@@ -1,0 +1,16 @@
+type: GenericCrafter
+name: Chrono silicon -> coal
+description: Converts 1 silicon into 2 coal every 0.5 s.
+size: 2
+category: crafting
+requirements: []
+alwaysUnlocked: true
+buildVisibility: shown
+health: 800
+itemCapacity: 20
+craftTime: 30
+consumes: {
+  items: [silicon/1]
+  power: 0.135
+}
+outputItem: coal/2

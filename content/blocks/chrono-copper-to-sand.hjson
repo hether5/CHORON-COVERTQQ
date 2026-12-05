@@ -1,0 +1,16 @@
+type: GenericCrafter
+name: Chrono copper -> sand
+description: Converts 1 copper into 1 sand every 0.5 s.
+size: 2
+category: crafting
+requirements: []
+alwaysUnlocked: true
+buildVisibility: shown
+health: 800
+itemCapacity: 20
+craftTime: 30
+consumes: {
+  items: [copper/1]
+  power: 0.065
+}
+outputItem: sand/1

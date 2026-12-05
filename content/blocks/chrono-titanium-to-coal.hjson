@@ -1,0 +1,16 @@
+type: GenericCrafter
+name: Chrono titanium -> coal
+description: Converts 1 titanium into 2 coal every 0.5 s.
+size: 2
+category: crafting
+requirements: []
+alwaysUnlocked: true
+buildVisibility: shown
+health: 800
+itemCapacity: 20
+craftTime: 30
+consumes: {
+  items: [titanium/1]
+  power: 0.12
+}
+outputItem: coal/2

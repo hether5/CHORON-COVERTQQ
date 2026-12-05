@@ -1,0 +1,16 @@
+type: GenericCrafter
+name: Chrono thorium -> coal
+description: Converts 1 thorium into 4 coal every 0.5 s.
+size: 2
+category: crafting
+requirements: []
+alwaysUnlocked: true
+buildVisibility: shown
+health: 800
+itemCapacity: 20
+craftTime: 30
+consumes: {
+  items: [thorium/1]
+  power: 0.18
+}
+outputItem: coal/4

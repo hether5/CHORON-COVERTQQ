@@ -1,0 +1,16 @@
+type: GenericCrafter
+name: Chrono copper -> graphite
+description: Converts 3 copper into 1 graphite every 0.5 s.
+size: 2
+category: crafting
+requirements: []
+alwaysUnlocked: true
+buildVisibility: shown
+health: 800
+itemCapacity: 20
+craftTime: 30
+consumes: {
+  items: [copper/3]
+  power: 0.265
+}
+outputItem: graphite/1
